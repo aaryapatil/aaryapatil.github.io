@@ -1,7 +1,9 @@
 ---
 permalink: /
+layout: home
 title: "Aarya / आर्या"
-author_profile: true
+role: "Assistant Professor, Departments of Statistics and Astronomy & Astrophysics, Penn State University."
+role_note: "Co-hired through the Institute for Computational and Data Sciences."
 redirect_from: 
   - /about/
   - /about.html
